@@ -37,6 +37,6 @@ Gutsy_Warrion17
 # user/3305572/about
 LiffiRi
 # user/627659/about
-"_MoVe_or_DiE_"
+_MoVe_or_DiE_
 # user/3393840/about
 Aridet
