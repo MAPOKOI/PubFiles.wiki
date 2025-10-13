@@ -54,3 +54,5 @@ Cyberpunk2077
 豊穣の女神
 # user/1266462/about
 RedizKa
+# user/1745944/about
+murderedprince
