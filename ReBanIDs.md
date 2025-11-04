@@ -60,3 +60,5 @@ murderedprince
 Duschwasborn
 # user/833979/about
 danilq
+# user/660507/about
+Шрам.
